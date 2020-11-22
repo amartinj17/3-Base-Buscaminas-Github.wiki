@@ -1,0 +1,3 @@
+
+***
+El juego consiste en encontrar, sin activar, todas las minas que están el tablero. Para ayudarnos, al hacer clic en una casilla, si no se activa una mina, aparecerá un número. Este número indica la cantidad de minas que hay en las casillas que le rodean inmediatamente, normalmente son 8 casillas al rededor, a excepción de en las esquinas y los bordes que son de 3 y 5 casillas al rededor respectivamente.
