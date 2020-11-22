@@ -1,1 +1,1 @@
-![Imagen del buscaminas](![Imagen del buscaminas](https://github.com/amartinj17/3-Base-Buscaminas-Github/blob/master/Wiki/CapturaBuena.png))
+![Imagen del buscaminas](https://github.com/amartinj17/3-Base-Buscaminas-Github/blob/master/Wiki/CapturaBuena.png)
