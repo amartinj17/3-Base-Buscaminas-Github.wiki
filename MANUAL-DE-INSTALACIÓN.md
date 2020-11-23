@@ -6,4 +6,4 @@
 
 
 
-[Descarga el ejecutable](https://github.com/amartinj17/3-Base-Buscaminas-Github/blob/master/t02.e33_BuscaminasBase.jar)
+[Descarga el ejecutable](https://github.com/amartinj17/3-Base-Buscaminas-Github/blob/master/Buscaminas.jar)
